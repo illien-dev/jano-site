@@ -12,12 +12,12 @@ interface Props {
 
 const { text, label, wrap = false, prefix, copy = 'Copy', class: cls = '' } = Astro.props;
 
-// The parts that name the skill get the accent: /jano, /jano:jano, $jano, ilien-dev/jano, jano@jano.
+// The parts that name the skill get the accent: /jano, /jano:jano, $jano, illien-dev/jano, jano@jano.
 // The command itself (/plugin, npx) gets a second, cooler accent and no underline.
-const skill = /^(\/jano(?::jano)?|\$jano|ilien-dev\/jano|jano@jano)$/;
+const skill = /^(\/jano(?::jano)?|\$jano|illien-dev\/jano|jano@jano)$/;
 const verb = /^(\/plugin|npx)$/;
 const parts = text
-  .split(/(\/jano(?::jano)?|\$jano|ilien-dev\/jano|jano@jano|\/plugin|npx)/)
+  .split(/(\/jano(?::jano)?|\$jano|illien-dev\/jano|jano@jano|\/plugin|npx)/)
   .filter(Boolean)
   .map((t) => ({ t, cls: skill.test(t) ? 'sk' : verb.test(t) ? 'cv' : '' }));
 ---

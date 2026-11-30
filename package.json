@@ -11,7 +11,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "astro build && wrangler deploy",
-    "lighthouse": "unlighthouse --site https://jano.ilien.dev --ci"
+    "lighthouse": "unlighthouse --site https://jano.illien.dev --ci"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

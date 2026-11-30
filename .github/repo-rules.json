@@ -1,8 +1,8 @@
 {
   "name": "Jano site",
-  "repo": "ilien-dev/jano-site",
+  "repo": "illien-dev/jano-site",
   "defaultBranch": "main",
-  "purpose": "presents Jano at jano.ilien.dev, in English and Spanish: what it does, how to install it and its questions and answers.",
+  "purpose": "presents Jano at jano.illien.dev, in English and Spanish: what it does, how to install it and its questions and answers.",
   "shipped": [],
   "issueFirst": true,
   "measured": {

@@ -1,6 +1,6 @@
 ---
 name: uncontributing
-description: Use before opening an issue, creating a branch, committing for a pull request, or writing a pull request title or description in the Jano site repository (ilien-dev/jano-site), even when the user only says "open a PR", "send this upstream" or "make a branch". Walks through CONTRIBUTING.md (one change per PR, <type>/ branch names, Conventional Commit titles, the short PR format, screenshots) and checks the result with .github/scripts/check-pr.cjs.
+description: Use before opening an issue, creating a branch, committing for a pull request, or writing a pull request title or description in the Jano site repository (illien-dev/jano-site), even when the user only says "open a PR", "send this upstream" or "make a branch". Walks through CONTRIBUTING.md (one change per PR, <type>/ branch names, Conventional Commit titles, the short PR format, screenshots) and checks the result with .github/scripts/check-pr.cjs.
 ---
 
 # Contributing to Jano site
@@ -11,11 +11,11 @@ out the difference. The check script decides, not this text: run it.
 
 ## 1. In scope, and new?
 
-- Jano site presents Jano at jano.ilien.dev, in English and Spanish: what it does, how to install it and its questions and answers. If the change does not serve that, say so and stop: it will be rejected.
+- Jano site presents Jano at jano.illien.dev, in English and Spanish: what it does, how to install it and its questions and answers. If the change does not serve that, say so and stop: it will be rejected.
 - Search before writing anything:
   ```
-  gh pr list --repo ilien-dev/jano-site --state all --search "<keywords>"
-  gh issue list --repo ilien-dev/jano-site --state all --search "<keywords>"
+  gh pr list --repo illien-dev/jano-site --state all --search "<keywords>"
+  gh issue list --repo illien-dev/jano-site --state all --search "<keywords>"
   ```
   If a PR or issue already covers it, report it to the user instead of duplicating it.
 - Every change here starts with an issue. Open it (or find it) and wait until the maintainer

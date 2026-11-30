@@ -1,6 +1,6 @@
 # jano-site
 
-The product page for [Jano](https://github.com/ilien-dev/jano), live at **https://jano.ilien.dev**.
+The product page for [Jano](https://github.com/illien-dev/jano), live at **https://jano.illien.dev**.
 
 Built with Astro and Tailwind CSS, served as static assets by a Cloudflare Worker. Every push to
 `main` builds and deploys through Cloudflare Workers Builds.
@@ -21,7 +21,7 @@ Pushing to `main` deploys. To deploy by hand: `npm run deploy` (needs `wrangler 
 ## Performance
 
 ```sh
-npm run lighthouse   # Unlighthouse against https://jano.ilien.dev
+npm run lighthouse   # Unlighthouse against https://jano.illien.dev
 ```
 
 ## Assets

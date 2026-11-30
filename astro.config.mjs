@@ -20,7 +20,7 @@ const nestedNotFound = {
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://jano.ilien.dev',
+  site: 'https://jano.illien.dev',
   build: { inlineStylesheets: 'always' },
   integrations: [nestedNotFound],
   vite: {

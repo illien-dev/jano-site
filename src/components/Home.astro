@@ -16,7 +16,7 @@ interface Props {
 const { lang } = Astro.props;
 const s = strings[lang];
 const projects = projectsFor(lang);
-const site = 'https://jano.ilien.dev';
+const site = 'https://jano.illien.dev';
 // A scene's dark file; main.ts swaps every [data-scene] to the visitor's theme.
 const src = (file: string) => `/scenes/${file}-dark.svg`;
 const jano = (name: string) => (lang === 'es' ? `es/jano-${name}` : `jano-${name}`);
@@ -26,7 +26,7 @@ const heroFile = (slug: string) => (slug === 'jano' ? jano('hero') : `${slug}-he
 // If GitHub cannot be reached, the line leaves the number out instead of showing a stale one.
 let version: string | null = null;
 try {
-  const res = await fetch('https://raw.githubusercontent.com/ilien-dev/jano/main/.claude-plugin/plugin.json');
+  const res = await fetch('https://raw.githubusercontent.com/illien-dev/jano/main/.claude-plugin/plugin.json');
   if (res.ok) version = (await res.json()).version ?? null;
 } catch {}
 const localAgents = agents.map((g) => (g.name === 'More agents' ? { ...g, name: s.moreAgents } : g));
@@ -44,7 +44,7 @@ const jsonLd = {
       applicationCategory: 'DeveloperApplication',
       operatingSystem: 'Windows, macOS, Linux',
       license: 'https://opensource.org/licenses/MIT',
-      sameAs: 'https://github.com/ilien-dev/jano',
+      sameAs: 'https://github.com/illien-dev/jano',
       keywords: s.keywords,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     },
@@ -77,7 +77,7 @@ const jsonLd = {
         <a class="nav-a" href="#faq">{s.nav.faq}</a>
       </nav>
       <div class="flex items-center gap-2.5">
-        <a class="btn btn-sm btn-gh" href="https://github.com/ilien-dev/jano" aria-label="GitHub"><Icon name="github" /><span class="gh-t">GitHub</span> <Icon name="ArrowUpRight" size={16} class="arr" /></a>
+        <a class="btn btn-sm btn-gh" href="https://github.com/illien-dev/jano" aria-label="GitHub"><Icon name="github" /><span class="gh-t">GitHub</span> <Icon name="ArrowUpRight" size={16} class="arr" /></a>
         <a class="btn btn-sm" href={s.altHref} hreflang={s.altLang} lang={s.altLang} aria-label={s.altLabel}>{s.altShort}</a>
         <ThemeSwitch t={s.theme} />
       </div>
@@ -99,7 +99,7 @@ const jsonLd = {
               <div class="c-big"><span class="text-hot">/</span>jano<span class="blink"></span></div>
               <p class="m-0 mt-3 flex items-center gap-2 font-mono text-[13px] text-muted">
                 <span class="live"></span>
-                {version ? <a class="text-muted no-underline hover:text-ink" href={`https://github.com/ilien-dev/jano/releases/tag/v${version}`}>v{version}</a> : null}
+                {version ? <a class="text-muted no-underline hover:text-ink" href={`https://github.com/illien-dev/jano/releases/tag/v${version}`}>v{version}</a> : null}
                 {version ? ' · ' : ''}{s.skillLine}
               </p>
             </div>
@@ -114,11 +114,11 @@ const jsonLd = {
             </div>
             <div class="panels">
               <div class="panel" role="tabpanel" id="panel-plugin" aria-labelledby="tab-plugin" data-active="true">
-                <Cmd text="/plugin marketplace add ilien-dev/jano" label={s.copyMarket} copy={s.copy} prefix="1" />
+                <Cmd text="/plugin marketplace add illien-dev/jano" label={s.copyMarket} copy={s.copy} prefix="1" />
                 <Cmd text="/plugin install jano@jano" label={s.copyPlugin} copy={s.copy} prefix="2" />
               </div>
               <div class="panel" role="tabpanel" id="panel-npx" aria-labelledby="tab-npx" data-active="false" inert>
-                <Cmd text="npx skills add ilien-dev/jano" label={s.copyNpx} copy={s.copy} prefix="$" />
+                <Cmd text="npx skills add illien-dev/jano" label={s.copyNpx} copy={s.copy} prefix="$" />
               </div>
             </div>
             <p class="m-0 text-sm leading-normal text-muted">
@@ -325,7 +325,7 @@ const jsonLd = {
 
       <footer class="reveal mx-auto flex max-w-[1240px] flex-wrap justify-between gap-3 border-t-[1.5px] border-line px-6 pt-7 text-[15px] text-muted">
         <span class="inline-flex items-center gap-2"><Icon name="Scale" size={16} />{s.footer}</span>
-        <a class="nav-a inline-flex items-center gap-2" href="https://github.com/ilien-dev/jano/releases"><Icon name="Tag" size={16} />{s.releases}</a>
+        <a class="nav-a inline-flex items-center gap-2" href="https://github.com/illien-dev/jano/releases"><Icon name="Tag" size={16} />{s.releases}</a>
       </footer>
     </main>
   </div>

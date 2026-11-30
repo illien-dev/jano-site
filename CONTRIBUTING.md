@@ -3,10 +3,10 @@
 Thanks for wanting to help. A contribution does not have to be a pull request: a clear issue
 that reports a bug or proposes an improvement is a contribution too.
 
-Jano site presents Jano at jano.ilien.dev, in English and Spanish: what it does, how to install it and its questions and answers. **A contribution that drifts away from that purpose will be rejected**,
+Jano site presents Jano at jano.illien.dev, in English and Spanish: what it does, how to install it and its questions and answers. **A contribution that drifts away from that purpose will be rejected**,
 however well it is made.
 
-<!-- This file is generated from .github/repo-rules.json by Nabu (https://github.com/ilien-dev/nabu).
+<!-- This file is generated from .github/repo-rules.json by Nabu (https://github.com/illien-dev/nabu).
      Project-specific notes go in .github/contributing-notes.md, which is copied below. -->
 
 ## Nothing is guaranteed
@@ -17,8 +17,8 @@ declined for its scope, its approach or the cost of maintaining it.
 
 ## Before you start
 
-- **Search first.** Look through the [pull requests](https://github.com/ilien-dev/jano-site/pulls?q=is%3Apr)
-  and the [issues](https://github.com/ilien-dev/jano-site/issues?q=is%3Aissue), open and closed. If someone
+- **Search first.** Look through the [pull requests](https://github.com/illien-dev/jano-site/pulls?q=is%3Apr)
+  and the [issues](https://github.com/illien-dev/jano-site/issues?q=is%3Aissue), open and closed. If someone
   already works on it, or it was declined, add to that conversation instead.
 - **Every change starts with an issue**, a typo or a broken link included. Say what is wrong and
   what you would change, and wait until it is accepted. A pull request that does not link an

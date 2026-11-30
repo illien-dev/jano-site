@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jano.ilien.dev/sitemap.xml
+Sitemap: https://jano.illien.dev/sitemap.xml
